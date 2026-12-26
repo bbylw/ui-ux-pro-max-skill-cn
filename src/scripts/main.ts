@@ -558,7 +558,7 @@ const styleDossiers: Record<string, StyleDossier> = {
         artClass: 'art-soft',
         palette: ['#E8B4B8', '#A8D5BA', '#D4AF37', '#FFF5F5'],
         tags: ['柔和阴影', '细腻层次', '宁静高级', '有机曲线'],
-        desc: '上游 Serenity Spa 示例的经典推荐风格（cost:low / risk:conditional）。适合健康养生、美容、生活方式品牌与高端服务；关键词是柔和阴影、细腻层次与宁静质感，明确避开高饱和霓虹、生硬动画与深色模式滥用。',
+        desc: 'Serenity Spa 示例的经典推荐风格（cost:low / risk:conditional）。适合健康养生、美容、生活方式品牌与高端服务；关键词是柔和阴影、细腻层次与宁静质感，明确避开高饱和霓虹、生硬动画与深色模式滥用。',
         query: 'beauty spa wellness',
     },
     bento: {
@@ -576,7 +576,7 @@ const styleDossiers: Record<string, StyleDossier> = {
         artClass: 'art-swiss',
         palette: ['#E63312', '#111111', '#F6F3EC', '#8C877D'],
         tags: ['网格系统', '负空间', '秩序与理性', '字体优先'],
-        desc: '上游 Retheme 换肤示例的推荐风格方向之一。以严格网格、无衬线字体层级和大面积留白建立秩序感，适合金融科技、建筑事务所、企业官网与工具型产品；所有装饰让位于信息可读性。',
+        desc: 'Retheme 换肤示例的推荐风格方向之一。以严格网格、无衬线字体层级和大面积留白建立秩序感，适合金融科技、建筑事务所、企业官网与工具型产品；所有装饰让位于信息可读性。',
         query: 'minimalism swiss style',
     },
     ainative: {
@@ -1154,7 +1154,7 @@ qs('#load-retheme-prompt')?.addEventListener('click', () => {
         '最后总结改动的文件以及仍然残留的硬编码样式。',
     ].join('\n');
     updatePromptOutput();
-    showToast('已载入上游 Retheme 换肤提示词');
+    showToast('已载入 Retheme 换肤提示词');
 });
 
 fitSelectWidths();
