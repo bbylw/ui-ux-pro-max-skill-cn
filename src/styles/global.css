@@ -1431,7 +1431,7 @@ ul {
     color: var(--ink);
 }
 
-.piece-caption span:not(.cap-dots):not(.cap-arrow) {
+.piece-caption span:not(.cap-dots) {
     display: block;
     font-size: 12.5px;
     color: var(--muted);
@@ -1457,18 +1457,7 @@ ul {
     border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
-.cap-arrow {
-    font-size: 21px;
-    color: var(--muted);
-    transition: transform 0.25s ease, color 0.25s ease;
-}
-
-.style-open:hover .cap-arrow {
-    transform: translate(3px, -3px);
-    color: var(--accent-soft);
-}
-
-/* Art 1: Glassmorphism */
+.style-open:hover /* Art 1: Glassmorphism */
 .art-glass {
     background: linear-gradient(135deg, #1B172B 0%, #3A1C2C 52%, #0E2932 100%);
 }
