@@ -2,24 +2,31 @@
 
 <p align="center">
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.az.md">🇦🇿 Azərbaycanca</a> |
+  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ar.md">🇸🇦 العربية</a> |
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.id.md">🇮🇩 Bahasa Indonesia</a> |
+  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ja.md">🇯🇵 日本語</a> |
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ko.md">🇰🇷 한국어</a> |
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.vi.md">🇻🇳 Tiếng Việt</a> |
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.md">🇨🇳 简体中文（上游官方版）</a> |
-  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md">🇺🇸 English</a>
+  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh-Hant.md">🇭🇰 繁體中文</a> |
+  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md">🇺🇸 English</a> |
+  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.uk.md">🇺🇦 Українська</a> |
+  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.fr.md">🇫🇷 Français</a> |
+  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.fa.md">🇮🇷 فارسی</a> |
+  <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.tr.md">🇹🇷 Türkçe</a>
 </p>
 
 <p align="center">
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases"><img src="https://img.shields.io/github/v/release/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=blue" alt="GitHub Release"></a>
-  <img src="https://img.shields.io/badge/reasoning_rules-192-green?style=for-the-badge" alt="192 条推理规则">
-  <img src="https://img.shields.io/badge/UI_styles-79_searchable-purple?style=for-the-badge" alt="79 种可检索 UI 风格">
+  <img src="https://img.shields.io/badge/reasoning_rules-194-green?style=for-the-badge" alt="194 条推理规则">
+  <img src="https://img.shields.io/badge/UI_styles-80_searchable-purple?style=for-the-badge" alt="80 种可检索 UI 风格">
   <img src="https://img.shields.io/badge/python-3.x-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.x">
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE"><img src="https://img.shields.io/github/license/nextlevelbuilder/ui-ux-pro-max-skill?style=for-the-badge&color=green" alt="License"></a>
 </p>
 
 <p align="center">
   <a href="https://www.npmjs.com/package/ui-ux-pro-max-cli"><img src="https://img.shields.io/npm/v/ui-ux-pro-max-cli?style=flat-square&logo=npm&label=CLI" alt="npm"></a>
-  <a href="https://www.npmjs.com/package/ui-ux-pro-max-cli"><img src="https://img.shields.io/npm/dm/ui-ux-pro-max-cli?style=flat-square&label=downloads" alt="npm downloads"></a>
+  <a href="https://www.npmjs.com/package/ui-ux-pro-max-cli"><img src="https://img.shields.io/npm/dm/ui-ux-pro-max-cli?style=flat-square&logo=npm&label=downloads" alt="npm downloads"></a>
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/stargazers"><img src="https://img.shields.io/github/stars/nextlevelbuilder/ui-ux-pro-max-skill?style=flat-square&logo=github" alt="GitHub stars"></a>
   <a href="https://paypal.me/uiuxpromax"><img src="https://img.shields.io/badge/PayPal-Support%20Development-00457C?style=flat-square&logo=paypal&logoColor=white" alt="PayPal"></a>
 </p>
@@ -34,7 +41,7 @@
 
 <p align="center">
   <b>如果这个项目对你有帮助，欢迎支持项目发展：</b><br><br>
-  <a href="https://paypal.me/uiuxpromax"><img src="https://img.shields.io/badge/PayPal-Donate-00457C?style=flat-square&logo=paypal&logoColor=white" alt="PayPal Donate"></a>
+  <a href="https://paypal.me/uiuxpromax"><img src="https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal Donate"></a>
 </p>
 
 <p align="center">
@@ -140,9 +147,9 @@ v2.0 的旗舰特性是**设计系统生成器（Design System Generator）**—
                               ▼
 ┌─────────────────────────────────────────────────────────────────┐
 │  2. 多域搜索 (5 路并行搜索)                                       │
-│     • 产品类型匹配 (192 个分类)                                   │
-│     • 风格推荐 (79 种可检索；50 种活跃)                           │
-│     • 配色方案选择 (192 套)                                       │
+│     • 产品类型匹配 (194 个分类)                                   │
+│     • 风格推荐 (80 种可检索；51 种活跃)                           │
+│     • 配色方案选择 (194 套)                                       │
 │     • 落地页模式 (34 种)                                          │
 │     • 字体配对 (74 组)                                            │
 └─────────────────────────────────────────────────────────────────┘
@@ -164,7 +171,7 @@ v2.0 的旗舰特性是**设计系统生成器（Design System Generator）**—
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-### 192 条行业专属推理规则
+### 194 条行业专属推理规则
 
 推理引擎包含针对以下领域的专门规则：
 
@@ -189,13 +196,13 @@ v2.0 的旗舰特性是**设计系统生成器（Design System Generator）**—
 
 ## 功能特性
 
-- **79 种可检索 UI 风格（50 种活跃）** - 玻璃拟态 (Glassmorphism)、粘土拟态 (Claymorphism)、极简主义、粗野主义、新拟态 (Neumorphism)、Bento 网格、深色模式、AI 原生 UI 等
-- **192 套配色方案** - 与 192 种产品类型 1:1 对齐的行业专属调色板
+- **80 种可检索 UI 风格（51 种活跃）** - 玻璃拟态 (Glassmorphism)、粘土拟态 (Claymorphism)、极简主义、粗野主义、新拟态 (Neumorphism)、Bento 网格、深色模式、AI 原生 UI 等
+- **194 套配色方案** - 与 194 种产品类型 1:1 对齐的行业专属调色板
 - **74 组字体配对** - 精选排版组合，含 Google Fonts 导入
 - **25 种图表类型** - 适用于仪表盘与数据分析场景的可视化建议
 - **22 种技术栈** - React、Next.js、Astro、Vue、Nuxt.js、Nuxt UI、Svelte、SwiftUI、React Native、Flutter、HTML+Tailwind、shadcn/ui、Jetpack Compose、Angular、Laravel、Three.js、JavaFX、WPF、WinUI 3、UWP、Avalonia、Uno Platform
-- **119 条 UX 准则** - 最佳实践、反模式、无障碍规则、弹性文本布局、紧凑标签与可取消交互
-- **192 条推理规则** - 行业专属的设计系统生成（v2.0 新增）
+- **141 条 UX 准则** - 最佳实践、反模式、无障碍规则、弹性文本布局、紧凑标签、可取消交互、Web 地图（署名、地图无障碍、分级统计图、弹窗、聚合）以及表单错误处理（清除已修复错误、保留输入、未保存更改警告、撤销、对话框焦点）。参见 [IME 安全的 Enter 快捷键](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/docs/ime-composition.md)。
+- **194 条推理规则** - 行业专属的设计系统生成（v2.0 新增）
 
 ### 弹性文本与紧凑型 UI
 
@@ -209,15 +216,15 @@ v2.0 的旗舰特性是**设计系统生成器（Design System Generator）**—
 
 ### 风格分类体系
 
-目录包含 **79 种可检索风格**，均带有稳定 ID 和别名：
+目录包含 **80 种可检索风格**，均带有稳定 ID 和别名：
 
 | 状态 | 数量 | 搜索行为 |
 |------|-----:|----------|
-| Active（活跃） | 50 | 参与常规推荐，并默认展示在画廊中 |
+| Active（活跃） | 51 | 参与常规推荐，并默认展示在画廊中 |
 | Supplemental（补充） | 29 | 仅在精确名称或明确的变体/设计系统意图下返回；可通过画廊状态筛选查看 |
 | Deprecated（弃用） | 9 | 不参与常规排名；旧名称会重定向到规范风格或落地页模式 |
 
-活跃集合涵盖 43 个通用视觉家族、2 个移动端专用风格、3 个官方平台/设计系统、1 个平台材质和 1 个核心分析风格。当前的官方设计系统包括 Fluent 2、Shopify Polaris 和 Adobe Spectrum；Liquid Glass 被限定为 Apple 平台材质，Material 3 Expressive 保留为 Material 移动端变体，Spectrum 2 属于补充集。落地页结构存放在独立的 34 种模式落地页数据集中，不与视觉风格竞争 BM25 排名。
+活跃集合涵盖 43 个通用视觉家族、2 个移动端专用风格、4 个官方平台/设计系统、1 个平台材质和 1 个核心分析风格。当前的官方设计系统包括 Fluent 2、Shopify Polaris、Adobe Spectrum 和 Apple Native Experience；Liquid Glass 被限定为 Apple 平台材质，Material 3 Expressive 保留为 Material 移动端变体，Spectrum 2 属于补充集。落地页结构存放在独立的 34 种模式落地页数据集中，不与视觉风格竞争 BM25 排名。
 
 完整分类及来源元数据见 [`styles.csv`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/src/ui-ux-pro-max/data/styles.csv)。
 
@@ -227,7 +234,7 @@ v2.0 的旗舰特性是**设计系统生成器（Design System Generator）**—
 
 ### 🟢 基础版（本仓库）
 * **完全开源：** 适合个人开发者、爱好者和常规项目。
-* **核心 UI/UX 智能：** 完整提供 79 种可检索 UI 风格（50 种活跃）、192 种产品类型、配色方案和精选字体配对。
+* **核心 UI/UX 智能：** 完整提供 80 种可检索 UI 风格（51 种活跃）、194 种产品类型、配色方案和精选字体配对。
 * **智能推荐：** 内置 BM25 搜索引擎，实现高精度设计匹配。
 * **跨平台支持：** 为 22 个主流框架（React、Vue、Tailwind、iOS、Android 等）提供栈专属指南。
 * **设计系统生成：** 通过 CLI 即时生成定制化的 UI 规则、模式与逻辑。
@@ -249,6 +256,16 @@ v2.0 的旗舰特性是**设计系统生成器（Design System Generator）**—
 ```
 /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill
 /plugin install ui-ux-pro-max@ui-ux-pro-max-skill
+```
+
+不依赖特定 Agent 的客户端也可以通过 `.agents/plugins/marketplace.json` 使用同一仓库（与 Claude Marketplace 相同的 `ui-ux-pro-max` 插件及来源）。
+
+### 使用 GitHub CLI
+
+使用 [GitHub CLI](https://cli.github.com/) 安装该 skill：
+
+```bash
+gh skill install nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/ui-ux-pro-max
 ```
 
 ### 使用 CLI（推荐）
@@ -282,6 +299,7 @@ uipro init --ai augment     # Augment
 uipro init --ai codewhale   # CodeWhale
 uipro init --ai zcode       # ZCode
 uipro init --ai kimi        # Kimi Code
+uipro init --ai minimax     # MiniMax Code
 uipro init --ai amazonq     # Amazon Q Developer
 uipro init --ai openclaw    # OpenClaw (.agents/skills/)
 uipro init --ai autoclaw    # AutoClaw (skills/ 或 ~/.openclaw-autoclaw/skills)
@@ -294,10 +312,15 @@ npm 包名为 `ui-ux-pro-max-cli`，安装后仍使用 `uipro` 命令。旧版 `
 ### 全局安装（适用于所有项目）
 
 ```bash
-uipro init --ai claude --global    # 安装到 ~/.claude/skills/
-uipro init --ai cursor --global    # 安装到 ~/.cursor/skills/
-uipro init --ai zcode --global     # 安装到 ~/.zcode/skills/
-uipro init --ai kimi --global      # 安装到 ~/.kimi-code/skills/
+uipro init --ai claude --global   # 安装到 ~/.claude/skills/
+uipro init --ai cursor --global   # 安装到 ~/.cursor/skills/
+uipro init --ai windsurf --global # 安装到 ~/.codeium/windsurf/skills/
+uipro init --ai copilot --global  # 安装到 ~/.copilot/skills/
+uipro init --ai opencode --global # 安装到 ~/.config/opencode/skills/
+uipro init --ai antigravity --global # 安装到 ~/.agents/skills/
+uipro init --ai zcode --global    # 安装到 ~/.zcode/skills/
+uipro init --ai kimi --global     # 安装到 ~/.kimi-code/skills/
+uipro init --ai minimax --global  # 安装到 ~/.minimax/skills/
 uipro init --ai universal --global # 安装到 ~/.agents/skills/
 ```
 
@@ -330,7 +353,7 @@ python3 --version
 
 ### Skill 模式（自动激活）
 
-**支持：** Claude Code、Cursor、Windsurf、Antigravity、Codex CLI、Continue、Gemini CLI、OpenCode、Qoder、CodeBuddy、Droid (Factory)、KiloCode、Warp、Augment、CodeWhale、ZCode、Kimi Code、Amazon Q Developer、OpenClaw、GitHub Copilot
+**支持：** Claude Code、Cursor、Windsurf、Antigravity、Codex CLI、Continue、Gemini CLI、OpenCode、Qoder、CodeBuddy、Droid (Factory)、KiloCode、Warp、Augment、CodeWhale、ZCode、Kimi Code、MiniMax Code、Amazon Q Developer、OpenClaw、GitHub Copilot
 
 当你提出 UI/UX 相关请求时，skill 会自动激活。像平常一样自然对话即可：
 
@@ -339,6 +362,8 @@ python3 --version
 ```
 
 > **Trae**：请先切换到 **SOLO** 模式，skill 才会对 UI/UX 请求激活。
+> **GitHub Copilot**：会从 `.github/skills/*/SKILL.md` 发现 Agent Skills（全局为 `~/.copilot/skills/`）；工作区级指导通过 `.github/copilot-instructions.md` 提供。
+> **Antigravity**：会从 `.agents/skills/*/SKILL.md` 发现 Agent Skills（全局为 `~/.agents/skills/`）；工作区级指导通过 `AGENTS.md` 提供。
 
 ### 工作流模式（斜杠命令）
 
@@ -428,7 +453,7 @@ python3 --version
 
 如需直接使用设计系统生成器：
 
-> 注意：如果你通过 Continue 安装，请将下面命令中的 `.claude/skills/` 替换为 `.continue/skills/`。Droid (Factory) 请使用 `.factory/skills/`。ZCode 请使用 `.zcode/skills/`。Amazon Q Developer 请使用 `.amazonq/skills/`（Amazon Q 只会自动加载 `.amazonq/rules/ui-ux-pro-max.md` 这条规则；`.amazonq/skills/` 下的数据与脚本是该规则引用的文件）。
+> 注意：如果你通过 Continue 安装，请将下面命令中的 `.claude/skills/` 替换为 `.continue/skills/`。Droid (Factory) 请使用 `.factory/skills/`。ZCode 请使用 `.zcode/skills/`。MiniMax Code 请使用 `.minimax/skills/`。Amazon Q Developer 请使用 `.amazonq/skills/`（Amazon Q 只会自动加载 `.amazonq/rules/ui-ux-pro-max.md` 这条规则；`.amazonq/skills/` 下的数据与脚本是该规则引用的文件）。
 
 ```bash
 # 生成 ASCII 输出的设计系统
@@ -436,6 +461,10 @@ python3 .claude/skills/ui-ux-pro-max/scripts/search.py "beauty spa wellness" --d
 
 # 生成 Markdown 输出的设计系统
 python3 .claude/skills/ui-ux-pro-max/scripts/search.py "fintech banking" --design-system -f markdown
+
+# 导出设计 Token（需配合 --design-system）
+python3 .claude/skills/ui-ux-pro-max/scripts/search.py "fintech dashboard" --design-system --tokens dtcg
+python3 .claude/skills/ui-ux-pro-max/scripts/search.py "fintech dashboard" --design-system --tokens css
 
 # 按领域搜索
 python3 .claude/skills/ui-ux-pro-max/scripts/search.py "glassmorphism" --domain style
@@ -448,6 +477,10 @@ python3 .claude/skills/ui-ux-pro-max/scripts/search.py "orphan heading line bala
 python3 .claude/skills/ui-ux-pro-max/scripts/search.py "badge chip label wraps to second line" --domain ux
 python3 .claude/skills/ui-ux-pro-max/scripts/search.py "rapid chip animation interrupted" --domain ux
 
+# RTL / 阿拉伯语、希伯来语、波斯语界面（style 与 product 领域）
+python3 .claude/skills/ui-ux-pro-max/scripts/search.py "dashboard" --domain style --rtl=full
+python3 .claude/skills/ui-ux-pro-max/scripts/search.py "fintech" --domain product --rtl=partial
+
 # 按技术栈搜索指南
 python3 .claude/skills/ui-ux-pro-max/scripts/search.py "form validation" --stack react
 python3 .claude/skills/ui-ux-pro-max/scripts/search.py "responsive layout" --stack html-tailwind
@@ -457,7 +490,27 @@ python3 .claude/skills/ui-ux-pro-max/scripts/search.py "atlantafx primer enterpr
 python3 .claude/skills/ui-ux-pro-max/scripts/search.py "enterprise tableview density permission" --stack javafx
 ```
 
-Web 技术栈搜索支持版本感知。查询中未出现较旧的主版本时，只返回当前的活跃指南；明确包含旧版关键词或旧主版本（例如 `Svelte 4`、`Next.js 15`）时，只返回经过整理的遗留条目，并以 `Status` 和 `Applies To` 标注；当没有匹配的遗留指南时，搜索会直接返回空结果，而不是混合不同框架世代的内容。
+Web 技术栈搜索支持版本感知。查询中未出现较旧的主版本时，只返回当前的活跃指南；明确包含旧版关键词或旧主版本（例如 `Svelte 4` 或 `Next.js 15`）时，只返回经过整理的遗留条目，并以 `Status` 和 `Applies To` 标注；当没有匹配的遗留指南时，搜索会直接返回空结果，而不是混合不同框架世代的内容。
+
+### RTL 兼容性（`--rtl`）
+
+每一种风格和产品条目都带有面向从右到左界面（阿拉伯语、希伯来语、波斯语、乌尔都语）的 `rtl_level` 标注：
+
+| 级别 | 含义 |
+|------|------|
+| `full` | 方向无关：布局镜像后无需改动即可保持完整。 |
+| `partial` | 可以干净镜像，但个别组件与动效需要调整。 |
+| `caveats` | 风格或产品本身编码了阅读方向（动态排版、LTR 时间线、代码/终端界面、地图与座位排序）。 |
+
+```bash
+# 只返回无需额外处理即可镜像的风格
+python3 .claude/skills/ui-ux-pro-max/scripts/search.py "dashboard" --domain style --rtl=full
+
+# 返回所有级别，筛选结果仍带有 rtl_level 标注
+python3 .claude/skills/ui-ux-pro-max/scripts/search.py "mobile" --domain style --rtl
+```
+
+`--rtl` 必须显式指定 `--domain style` 或 `--domain product`。筛选在排名之后、`-n/--max-results` 截断之前执行，因此较窄的结果数量限制不会隐藏匹配行。该参数与 `--design-system` 和 `--stack` 同时使用会被拒绝。
 
 ### 持久化设计系统（Master + Overrides 模式）
 
@@ -469,7 +522,25 @@ python3 .claude/skills/ui-ux-pro-max/scripts/search.py "SaaS dashboard" --design
 
 # 同时创建页面级覆盖文件
 python3 .claude/skills/ui-ux-pro-max/scripts/search.py "SaaS dashboard" --design-system --persist -p "MyApp" --page "dashboard"
+
+# 同时在 MASTER.md 旁写入自包含的 preview.html
+python3 .claude/skills/ui-ux-pro-max/scripts/search.py "SaaS dashboard" --design-system --persist --preview -p "MyApp"
+
+# 在 MASTER.md 旁持久化机器可读的 Token（Token 仅限 Master 层）
+python3 .claude/skills/ui-ux-pro-max/scripts/search.py "SaaS dashboard" --design-system --persist --tokens dtcg -p "MyApp"
+python3 .claude/skills/ui-ux-pro-max/scripts/search.py "SaaS dashboard" --design-system --persist --tokens css -p "MyApp"
 ```
+
+`--preview` 需要配合 `--design-system` 使用。与 `--persist` 一起使用时，会在 `MASTER.md` 旁写入 `preview.html`；不搭配 `--persist` 时，可传入 `--output-dir` 指定 `preview.html` 的写入目录，省略该参数则会得到一个临时文件并打印其路径。除非同时传入 `--force`，否则会跳过已存在的文件。
+
+当查询中出现 RTL 文字，或查询中没有而项目名称中包含时，预览会采用 RTL 布局。开头的拉丁品牌名或缩写不会妨碍 RTL 推断，单独的数字也不会触发 RTL。使用 `--lang` 设置 HTML 语言标签，使用 `--direction rtl` 或 `--direction ltr` 显式指定布局方向，使用 `--ui-direction ltr`（或 `rtl`）可在标题混合文字时独立控制预览的界面外壳方向（项目标题使用 `dir="auto"` 与 Unicode 双向隔离）。阿拉伯字母文本默认使用 `ar`。对于波斯语或乌尔都语预览，传入 `--lang fa` 或 `--lang ur` 可在保持 RTL 布局的同时设置语言。
+
+```bash
+python3 .claude/skills/ui-ux-pro-max/scripts/search.py "clinic" --design-system --preview -p "Clinic" --lang ar --direction rtl
+python3 .claude/skills/ui-ux-pro-max/scripts/search.py "analytics dashboard" --design-system --preview -p "Dashboard — العربية" --ui-direction ltr
+```
+
+`--tokens dtcg` 输出 W3C Design Tokens JSON；`--tokens css` 输出 `:root` CSS 变量，命名方式与 `cli/assets/skills/design-system/scripts/generate-tokens.cjs` 一致。两者都需要配合 `--design-system` 使用。与 `--persist` 一起使用时，会在 `MASTER.md` 旁写入 `tokens.json`（使用 `--tokens css` 时还会写入 `tokens.css`）。`--page` 覆盖文件不会生成 Token 文件。
 
 这会创建如下 `design-system/` 目录结构：
 
@@ -477,6 +548,9 @@ python3 .claude/skills/ui-ux-pro-max/scripts/search.py "SaaS dashboard" --design
 design-system/
 └── myapp/                  # 每个项目一个目录（-p "MyApp" 的 slug）
     ├── MASTER.md           # 全局唯一事实源（颜色、排版、间距、组件）
+    ├── preview.html        # 生成结果的静态预览（配色、字体与组件）
+    ├── tokens.json         # W3C Design Tokens（使用 --tokens 持久化时生成）
+    ├── tokens.css          # CSS 变量（使用 --tokens css 持久化时生成）
     └── pages/
         └── dashboard.md    # 页面级覆盖（只记录与 Master 的偏差）
 ```
@@ -536,6 +610,13 @@ npm run sync:assets
 npm run check:assets
 npm run verify:data
 npm run typecheck
+
+# 4b. 提交 PR 前运行剩余的 CI 门禁
+# verify:data 不包含渲染后指南的契约测试，因此修改
+# 激活描述或技术栈列表后仍需要运行以下检查。
+cd .. && python3 -m pytest .claude/skills -q
+cd cli && npx playwright test   # 需要：npm ci && npx playwright install chromium
+cd ../gallery && npm test
 
 # 5. 构建并测试 CLI
 # `npm run build` 在可用时使用 Bun，否则在 `npm ci` 之后回退到 TypeScript 编译器输出
@@ -597,6 +678,7 @@ gh run download "$run_id" --name "catalog-refresh-review-$run_id"
 ```
 
 该 workflow 只读取 Google Fonts Developer API 和锁定版本的官方 Phosphor 包，把候选文件与 unified diff 写入 artifact，且只有只读仓库权限。它绝不 commit、push、开 PR 或 merge。必须先审核变更报告、排除项、license、相关性指标和离线门禁，然后才能手动把候选文件提升到 `src/ui-ux-pro-max/data/`。
+
 
 ## 自动化发布
 
@@ -663,6 +745,8 @@ rm -rf .claude/skills/ui-ux-pro-max   # Claude Code
 rm -rf .cursor/skills/ui-ux-pro-max   # Cursor
 rm -rf .windsurf/skills/ui-ux-pro-max # Windsurf
 rm -rf .agents/skills/ui-ux-pro-max   # Antigravity / Codex
+rm -rf .github/skills/ui-ux-pro-max   # GitHub Copilot (project)
+rm -rf ~/.copilot/skills/ui-ux-pro-max # GitHub Copilot (global)
 ```
 
 ### Claude.ai 的“上传 skill”对话框提示 "Zip contains too many files (maximum 200)"

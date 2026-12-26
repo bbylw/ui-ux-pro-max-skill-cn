@@ -51,8 +51,13 @@ installTabs.forEach((tab, index) => {
 // Copy to clipboard with fallback for non-secure contexts.
 async function copyText(text: string): Promise<void> {
     if (navigator.clipboard && window.isSecureContext) {
-        await navigator.clipboard.writeText(text);
-        return;
+        try {
+            await navigator.clipboard.writeText(text);
+            return;
+        } catch {
+            // Fall through to the legacy copy path when Clipboard API permission
+            // is unavailable (for example embedded or locked-down browsers).
+        }
     }
 
     const textarea = document.createElement('textarea');
