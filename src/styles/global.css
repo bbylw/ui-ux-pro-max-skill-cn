@@ -2912,12 +2912,22 @@ ul {
     align-items: center;
     gap: 10px;
     padding: 10px 16px;
+    min-height: 44px;
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid var(--line-strong);
     color: var(--ink);
     border-radius: 10px;
     font-size: 13px;
     cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.pf-btn-short { display: none; }
+
+.pf-col-idx {
+    font-size: 10px;
+    color: var(--accent-soft);
+    letter-spacing: 0.06em;
 }
 
 .pf-palette-btn:hover { border-color: var(--accent); }
@@ -2930,6 +2940,9 @@ ul {
 }
 
 .pf-col h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
     font-family: var(--font-mono);
     font-size: 11px;
     color: var(--faint);
@@ -2940,6 +2953,7 @@ ul {
 .pf-col a {
     font-size: 13.5px;
     color: var(--ink-dim);
+    transition: color 0.2s ease, background 0.2s ease;
 }
 
 .pf-col a:hover {
@@ -3522,12 +3536,99 @@ ul {
         padding: 28px 24px;
     }
 
-    .pf-top {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 32px 24px;
+    .prism-footer {
+        padding: 48px 0 20px;
+        padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
     }
 
-    .pf-intro { grid-column: span 2; }
+    .pf-top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 28px;
+        row-gap: 0;
+    }
+
+    .pf-intro {
+        grid-column: 1 / -1;
+        padding-bottom: 28px;
+        margin-bottom: 24px;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .pf-intro p {
+        font-size: 1.35rem;
+        line-height: 1.5;
+        margin: 12px 0 20px;
+    }
+
+    .pf-palette-btn {
+        border-radius: 999px;
+        padding: 10px 18px;
+        background: rgba(255, 255, 255, 0.06);
+        font-size: 13.5px;
+    }
+
+    .pf-palette-btn kbd { display: none; }
+    .pf-btn-full { display: none; }
+    .pf-btn-short { display: inline; }
+
+    .pf-col {
+        gap: 2px;
+    }
+
+    .pf-col h3 {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 10px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid var(--line);
+        font-size: 11.5px;
+        color: var(--ink-dim);
+    }
+
+    .pf-col a {
+        display: flex;
+        align-items: center;
+        min-height: 40px;
+        font-size: 14px;
+        border-radius: 6px;
+    }
+
+    .pf-col a:active {
+        color: var(--accent-soft);
+        background: rgba(255, 255, 255, 0.05);
+    }
+
+    .pf-wordmark {
+        margin: 36px 0 20px;
+        font-size: clamp(2rem, 10.6vw, 6rem);
+        letter-spacing: -0.04em;
+        background: linear-gradient(90deg, rgba(255, 77, 36, 0.62) 0%, rgba(255, 182, 39, 0.68) 48%, rgba(59, 232, 216, 0.52) 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+    }
+
+    .pf-bottom {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding-top: 18px;
+        font-size: 11.5px;
+    }
+
+    .pf-top-btn {
+        flex-shrink: 0;
+        margin-left: auto;
+        min-height: 40px;
+        padding: 0 12px;
+        gap: 6px;
+        border: 1px solid var(--line-strong);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.03);
+        font-size: 12px;
+        white-space: nowrap;
+    }
 
     .style-modal {
         grid-template-columns: minmax(0, 1fr);
@@ -3540,9 +3641,6 @@ ul {
 
     .sm-body { padding: 28px 24px; }
 
-    .pf-wordmark {
-        font-size: clamp(2.4rem, 11.4vw, 6rem);
-    }
 }
 
 @media (max-width: 560px) {
@@ -3605,8 +3703,10 @@ ul {
     .ps-text { padding: 20px 18px; font-size: 14px; }
     .ps-presets { padding: 14px 18px; }
 
-    .pf-top { grid-template-columns: minmax(0, 1fr); }
-    .pf-intro { grid-column: span 1; }
+    .pf-top { column-gap: 20px; }
+    .pf-intro p { font-size: 1.25rem; }
+    .pf-col a { font-size: 13.5px; min-height: 38px; }
+    .pf-bottom { flex-wrap: wrap; row-gap: 10px; }
 
     .modal-backdrop { padding: 12px; }
     .sm-palette { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -3621,4 +3721,17 @@ ul {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
     }
+}
+
+@media (hover: none) and (pointer: coarse) {
+    .pf-palette-btn kbd { display: none; }
+    .pf-col a { min-height: 40px; }
+}
+
+.pf-col a:focus-visible,
+.pf-top-btn:focus-visible,
+.pf-palette-btn:focus-visible {
+    outline: 2px solid var(--accent-soft);
+    outline-offset: 3px;
+    color: var(--ink);
 }
